@@ -10,7 +10,7 @@ Notes on how I approached each room. Questions, answers and flags are left out, 
 | 4 | /home Alone | [Read](day-04/README.md) |
 | 5 | Open House | [Read](day-05/README.md) |
 | 6 | hLLM Alone | [Read](day-06/README.md) |
-| 7 | (Home)page Alone | [Read](day-07/README.md) |
+| 7 | Home (Page) Alone | [Read](day-07/README.md) |
 | 8 | To be added | [Read](day-08/README.md) |
 | 9 | To be added | [Read](day-09/README.md) |
 | 10 | To be added | [Read](day-10/README.md) |
