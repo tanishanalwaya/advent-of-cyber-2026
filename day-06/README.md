@@ -23,7 +23,7 @@ How Large Language Models (LLMs) generate text, and how AI tools can help with s
 
 ### Helping McSkidy with LLMs
 
-I used the AI agents to help research the problem and analyse a suspicious email, then checked the sender address and links myself before drawing conclusions.
+The room uses AI agents to assist with security research and phishing email analysis. Their answers still need checking, especially around sender addresses and links.
 
 ## What I learned
 
